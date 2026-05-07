@@ -1,0 +1,13 @@
+openai-whisper
+streamlit
+groq
+python-dotenv
+fastapi
+uvicorn
+textblob
+numpy
+audio-recorder-streamlit
+pypdf2
+opencv-python
+mediapipe
+streamlit-webrtc
